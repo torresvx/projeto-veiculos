@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Novos 0km</title>
+    <style>
+        /* Estilo Padrão Padronizado */
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: #f4f7f6; /* Fundo cinza claro */
+            color: #333; 
+            margin: 0; 
+            padding: 20px; 
+            text-align: center; 
+        }
+
+        h1 { 
+            color: #2c3e50; /* Azul escuro */
+            margin-bottom: 30px; 
+        }
+
+        /* Container dos Cards */
+        .container { 
+            display: flex; 
+            flex-wrap: wrap; 
+            justify-content: center; 
+            gap: 25px; 
+        }
+
+        /* Estilo do Card individual */
+        .card { 
+            background-color: #ffffff; /* Fundo branco */
+            border-radius: 12px; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Sombra suave */
+            padding: 20px; 
+            width: 250px; 
+            border-top: 5px solid #e74c3c; /* Detalhe em Vermelho para 'Novos' */
+            transition: transform 0.3s; 
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .card:hover { 
+            transform: translateY(-10px); /* Efeito flutuar */
+        }
+
+        /* Container específico para o Logo */
+        .logo-container {
+            width: 100%;
+            height: 100px; /* Altura fixa para alinhar todos os logos */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 15px;
+            overflow: hidden; /* Garante que nada saia do container */
+        }
+
+        /* Estilo da imagem do Logo */
+        .car-logo {
+            max-height: 80px; /* Impede que o logo fique muito alto */
+            max-width: 80%;   /* Impede que o logo fique muito largo */
+            object-fit: contain; /* Garante que a imagem não fique esticada */
+        }
+
+        h3 { 
+            color: #2c3e50; 
+            margin: 10px 0 5px 0; 
+            font-size: 1.3em;
+        }
+
+        p { 
+            font-size: 0.9em; 
+            color: #7f8c8d; /* Cinza para texto secundário */
+            line-height: 1.4;
+            margin-top: 0;
+        }
+
+        /* Botão Voltar Padronizado */
+        .btn-voltar { 
+            display: inline-block; 
+            margin-top: 40px; 
+            padding: 12px 25px; 
+            background-color: #2c3e50; 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 8px; 
+            font-weight: bold; 
+            transition: 0.3s;
+        }
+
+        .btn-voltar:hover { 
+            background-color: #e74c3c; /* Muda para vermelho no hover */
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>✨ Veículos Zero KM (Lançamentos) ✨</h1>
+
+    <div class="container">
+        <% carros.forEach(carro => { %>
+            <div class="card">
+                <div class="logo-container">
+                    <img src="<%= carro.foto %>" alt="Logo <%= carro.modelo %>" class="car-logo">
+                </div>
+                <h3><%= carro.modelo %></h3>
+                <p><%= carro.descricao %></p>
+            </div>
+        <% }) %>
+    </div>
+
+    <br>
+    <a href="/" class="btn-voltar">Voltar ao Menu Principal</a>
+
+</body>
+</html>

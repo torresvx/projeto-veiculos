@@ -1,0 +1,5 @@
+[
+  { "modelo": "Fiat Mobi", "ano": 2022, "preco": "R$ 45.000" },
+  { "modelo": "Renault Kwid", "ano": 2021, "preco": "R$ 42.000" },
+  { "modelo": "VW Jetta GLI", "ano": 2023, "preco": "R$ 239.900" }
+]

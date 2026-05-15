@@ -1,0 +1,17 @@
+[
+  {
+    "modelo": "Honda Civic Type R",
+    "descricao": "Motor 2.0 turbo de 330cv, câmbio manual e desempenho lendário.",
+    "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Honda_Logo.svg/200px-Honda_Logo.svg.png"
+  },
+  {
+    "modelo": "Toyota Corolla Altis",
+    "descricao": "O sedã mais vendido do mundo, agora na versão Híbrida Flex.",
+    "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Toyota_car_logo.svg/200px-Toyota_car_logo.svg.png"
+  },
+  {
+    "modelo": "VW Jetta GLI 0km",
+    "descricao": "A combinação perfeita de sedan executivo com motor 2.0 TSI de 231cv.",
+    "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Volkswagen_logo_2019.svg/200px-Volkswagen_logo_2019.svg.png"
+  }
+]
